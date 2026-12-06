@@ -46,7 +46,7 @@
           '<div class="logo_container"><a href="index.html" aria-label="' + esc(SITE.name) + ' ana sayfa">' +
             '<div class="logo_content d-flex flex-row align-items-end justify-content-start">' +
               '<div class="logo_img"><img src="images/logo.svg" alt=""></div>' +
-              '<div class="logo_text">Efelearn</div>' +
+              '<div class="logo_text">Ef<span class="logo_accent">e-learn</span></div>' +
             '</div></a></div>' +
           '<nav class="main_nav_contaner ml-auto" aria-label="Ana menü">' +
             '<ul class="main_nav">' +
@@ -106,7 +106,7 @@
     '<footer class="footer"><div class="container"><div class="row">' +
       '<div class="col-lg-3 footer_col"><div class="footer_about">' +
         '<div class="logo_container"><a href="index.html"><div class="logo_content d-flex flex-row align-items-end justify-content-start">' +
-          '<div class="logo_img"><img src="images/logo.svg" alt=""></div><div class="logo_text">Efelearn</div></div></a></div>' +
+          '<div class="logo_img"><img src="images/logo.svg" alt=""></div><div class="logo_text">Ef<span class="logo_accent">e-learn</span></div></div></a></div>' +
         '<div class="footer_about_text"><p>Efelearn; yazılım, veri, yabancı dil ve tasarım kurslarını çevrimiçi sunan bir eğitim platformudur.</p></div>' +
         '<div class="footer_social"><ul>' +
           '<li><a href="' + s.instagram + '" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>' +

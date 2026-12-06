@@ -284,3 +284,11 @@ body:not([data-page="home"]) .home_container { z-index: 2; }
 .form-control, select.form-control, textarea.form-control { color: var(--ak-dark); }
 .form-control::placeholder { color: #64748b; opacity: 1; }
 select.form-control option { color: var(--ak-dark); }
+
+/* ---- Logo yazisi: "Ef" + "e-learn" (Efe ve e-learn kelime oyunu) ---- */
+.logo_text { text-transform: none; letter-spacing: -.3px; font-size: 24px; font-weight: 700; line-height: 1; margin-left: 8px; color: var(--ak-dark); }
+.logo_accent { color: var(--ak-primary); }
+.footer .logo_text { color: #fff; }
+.footer .logo_accent { color: #67e8f9; }
+@media (max-width: 1199px) and (min-width: 992px) { .logo_text { font-size: 20px; } }
+@media (max-width: 575px) { .logo_text { font-size: 21px; } }

@@ -50,7 +50,7 @@
   var unread = Store.all('messages').filter(function (m) { return !m.read; }).length;
   $('#admin_shell').html(
     '<a class="skip_link" href="#ad_main">İçeriğe geç</a>' +
-    '<aside class="ad_side" aria-label="Yönetim menüsü"><div class="ad_brand"><img src="../images/logo.svg" alt="">Efelearn <span>Yönetim</span></div><nav><ul>' +
+    '<aside class="ad_side" aria-label="Yönetim menüsü"><div class="ad_brand"><img src="../images/logo.svg" alt=""><span class="ad_name">Ef<em>e-learn</em></span> <span>Yönetim</span></div><nav><ul>' +
     nav.map(function (n) {
       return '<li><a href="' + n[1] + '" class="' + (page === n[0] ? 'active' : '') + '"' + (page === n[0] ? ' aria-current="page"' : '') + '><i class="fa ' + n[2] + '" aria-hidden="true"></i> ' + n[3] +
         (n[0] === 'messages' && unread ? ' <b class="ad_badge">' + unread + '</b>' : '') + '</a></li>';

@@ -46,3 +46,6 @@ label{font-weight:600;color:#0b1f33}
 .custom-control .invalid-feedback { flex-basis: 100%; margin-left: 32px; }
 .was-validated .custom-control-input:invalid { outline: 2px solid #b91c1c; outline-offset: 1px; }
 .was-validated .custom-control-input:invalid ~ .invalid-feedback { display: block; }
+
+.ad_brand .ad_name{color:#fff;font-weight:700;font-size:20px;letter-spacing:-.3px}.ad_brand .ad_name em{font-style:normal;color:#67e8f9}
+.ad_brand{flex-wrap:wrap;gap:4px 10px}.ad_brand .ad_name{white-space:nowrap}.ad_brand > span:last-child{font-size:14px}

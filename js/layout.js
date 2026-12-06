@@ -129,7 +129,7 @@
       '<div class="col-lg-5 footer_col"><div class="row">' +
         '<div class="col-md-5 footer_sub"><div class="footer_contact"><div class="footer_title">İletişim</div><div class="footer_contact_info">' +
           '<div class="footer_contact_item"><div class="footer_contact_title">Adres:</div><div class="footer_contact_line">' + esc(SITE.address) + '</div></div>' +
-          '<div class="footer_contact_item"><div class="footer_contact_title">Telefon:</div><div class="footer_contact_line"><a href="tel:+902625550123">' + esc(SITE.phone) + '</a></div></div>' +
+          '<div class="footer_contact_item"><div class="footer_contact_title">Telefon:</div><div class="footer_contact_line"><a href="tel:+902621234567">' + esc(SITE.phone) + '</a></div></div>' +
           '<div class="footer_contact_item"><div class="footer_contact_title">E-posta:</div><div class="footer_contact_line">' + esc(SITE.email) + '</div></div>' +
         '</div></div></div>' +
         '<div class="col-md-7 footer_sub"><div class="footer_title">Konum</div>' +

@@ -8,7 +8,7 @@
     name: 'Efelearn',
     slogan: 'Online kurslar ve sertifika',
     address: 'Kocaeli Üniversitesi Teknoloji Fakültesi, Kabaoğlu, Kocaeli Ünv. Kampüsü No:2, 41000 İzmit / Kocaeli',
-    phone: '+90 262 555 01 23',
+    phone: '+90 262 123 45 67',
     email: 'info@efelearn.example',
     crmEmail: 'musteri.iliskileri@efelearn.example',
     designer: 'Gani Efe Harputlu',

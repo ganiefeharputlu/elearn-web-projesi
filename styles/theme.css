@@ -279,3 +279,8 @@ body:not([data-page="home"]) .home_container { z-index: 2; }
 .custom-control .invalid-feedback { flex-basis: 100%; margin-left: 32px; }
 .was-validated .custom-control-input:invalid { outline: 2px solid #b91c1c; outline-offset: 1px; }
 .was-validated .custom-control-input:invalid ~ .invalid-feedback { display: block; }
+
+/* Sablonun .form-control kirmizi yazi rengi duzeltildi */
+.form-control, select.form-control, textarea.form-control { color: var(--ak-dark); }
+.form-control::placeholder { color: #64748b; opacity: 1; }
+select.form-control option { color: var(--ak-dark); }

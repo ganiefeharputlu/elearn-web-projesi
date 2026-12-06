@@ -133,7 +133,7 @@
           '<div class="footer_contact_item"><div class="footer_contact_title">E-posta:</div><div class="footer_contact_line">' + esc(SITE.email) + '</div></div>' +
         '</div></div></div>' +
         '<div class="col-md-7 footer_sub"><div class="footer_title">Konum</div>' +
-          '<div class="footer_map"><iframe title="Efelearn konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Umuttepe+Kamp%C3%BCs%C3%BC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' +
+          '<div class="footer_map"><iframe title="Efelearn konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Teknoloji+Fak%C3%BCltesi&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' +
         '</div>' +
       '</div></div>' +
     '</div>' +

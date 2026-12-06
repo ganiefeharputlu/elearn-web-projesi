@@ -301,3 +301,11 @@ select.form-control option { color: var(--ak-dark); }
 .milestones .bg_cover::after { content: ''; position: absolute; inset: 0; background: rgba(11, 31, 51, .55); }
 .home_background.bg_cover { background-color: var(--ak-dark); }
 @media (hover: none) { .bg_cover { background-attachment: scroll; } }
+
+/* Eğitim slider okları: kartların arkasında kalıyordu */
+button.courses_slider_nav { z-index: 5; box-shadow: 0 4px 12px rgba(11, 31, 51, .25); }
+@media (max-width: 1500px) {
+  .courses_slider_prev { left: -22px; }
+  .courses_slider_next { right: -22px; }
+}
+

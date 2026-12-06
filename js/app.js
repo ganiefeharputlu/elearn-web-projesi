@@ -317,6 +317,14 @@
     });
   };
 
+  /* Arka plan görselleri: parallax eklentisi yerine düz CSS arka planı kullanılır.
+     (Eklentinin "ayna" katmanı bazı tarayıcılarda sayfaya geri dönüşte çizilmiyor, görsel kayboluyordu.) */
+  document.querySelectorAll('[data-parallax="scroll"][data-image-src]').forEach(function (el) {
+    el.style.backgroundImage = 'url("' + el.getAttribute('data-image-src') + '")';
+    el.classList.add('bg_cover');
+    el.removeAttribute('data-parallax');
+  });
+
   if (pages[page]) { pages[page](); }
   if (window.initReveal) { window.initReveal(); }
 })(jQuery);

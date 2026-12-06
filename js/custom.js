@@ -251,53 +251,63 @@ $(document).ready(function()
 
 	function initMilestones()
 	{
-		if($('.milestone_counter').length)
+		/* Sayaclar: ekranda gorununce 0'dan son degere sayar.
+		   Sayfa daha once kaydirilmis (geri donus, yenileme) ve sayac zaten gecilmisse
+		   animasyon beklenmeden son deger gosterilir. */
+		var items = document.querySelectorAll('.milestone_counter');
+		if(!items.length){ return; }
+
+		var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+		function fmt(n){ return Number(n).toLocaleString('tr-TR'); }
+
+		function show(el, value)
 		{
-			var milestoneItems = $('.milestone_counter');
-
-	    	milestoneItems.each(function(i)
-	    	{
-	    		var ele = $(this);
-	    		var endValue = ele.data('end-value');
-	    		var eleValue = ele.text();
-
-	    		/* Use data-sign-before and data-sign-after to add signs
-	    		infront or behind the counter number (+, k, etc) */
-	    		var signBefore = "";
-	    		var signAfter = "";
-
-	    		if(ele.attr('data-sign-before'))
-	    		{
-	    			signBefore = ele.attr('data-sign-before');
-	    		}
-
-	    		if(ele.attr('data-sign-after'))
-	    		{
-	    			signAfter = ele.attr('data-sign-after');
-	    		}
-
-	    		var milestoneScene = new ScrollMagic.Scene({
-		    		triggerElement: this,
-		    		triggerHook: 'onEnter',
-		    		reverse:false
-		    	})
-		    	.on('start', function()
-		    	{
-		    		var counter = {value:eleValue};
-		    		var counterTween = TweenMax.to(counter, 4,
-		    		{
-		    			value: endValue,
-		    			roundProps:"value", 
-						ease: Circ.easeOut, 
-						onUpdate:function()
-						{
-							document.getElementsByClassName('milestone_counter')[i].innerHTML = signBefore + counter.value + signAfter;
-						}
-		    		});
-		    	})
-			    .addTo(ctrl);
-	    	});
+			el.textContent = (el.getAttribute('data-sign-before') || '') + fmt(value) + (el.getAttribute('data-sign-after') || '');
 		}
+
+		function animate(el)
+		{
+			var end = parseFloat(el.getAttribute('data-end-value')) || 0;
+			if(reduce || !window.TweenMax){ show(el, end); return; }
+			var counter = {value:0};
+			TweenMax.to(counter, 2.5,
+			{
+				value: end,
+				roundProps:'value',
+				ease: Circ.easeOut,
+				onUpdate:function(){ show(el, counter.value); },
+				onComplete:function(){ show(el, end); }
+			});
+		}
+
+		var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries)
+		{
+			entries.forEach(function(en)
+			{
+				if(en.isIntersecting){ io.unobserve(en.target); animate(en.target); }
+			});
+		}, {threshold:0.2}) : null;
+
+		Array.prototype.forEach.call(items, function(el)
+		{
+			var end = parseFloat(el.getAttribute('data-end-value')) || 0;
+			var rect = el.getBoundingClientRect();
+			if(!io || rect.bottom < 0)
+			{
+				show(el, end);          /* gorunur alanin ustunde veya IO yok: dogrudan son deger */
+			}
+			else
+			{
+				io.observe(el);         /* gorununce animasyonla say */
+			}
+		});
+
+		/* Geri/ileri ile bfcache'den donuldugunde de rakamlar dolu kalsin */
+		window.addEventListener('pageshow', function(e)
+		{
+			if(e.persisted){ Array.prototype.forEach.call(items, function(el){ if(el.textContent.replace(/D/g,'') === '0'){ show(el, parseFloat(el.getAttribute('data-end-value')) || 0); } }); }
+		});
 	}
 
 	/* 

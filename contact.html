@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İletişim | Atlas Akademi</title>
+<meta name="description" content="Atlas Akademi iletişim bilgileri, harita ve şikayet/öneri formu.">
+<link rel="icon" href="images/logo.svg">
+<link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
+<link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
+<link rel="stylesheet" type="text/css" href="styles/main_styles.css">
+<link rel="stylesheet" type="text/css" href="styles/responsive.css">
+<link rel="stylesheet" type="text/css" href="styles/theme.css">
+</head>
+<body data-page="contact" data-nav="contact">
+<div class="super_container">
+<div id="ak-header"></div>
+<main id="main">
+
+<div id="ak-hero" data-title="İletişim" data-img="images/contact.jpg" data-crumbs="İletişim"></div>
+<section class="page_section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7 mb-5">
+        <h2 class="section_title_left">Şikayet ve Öneri Formu</h2>
+        <p>Görüş ve önerilerinizi bize iletin. Mesajınız müşteri ilişkileri temsilcimize e-posta ile gönderilir.</p>
+        <div id="form_alert" class="alert" role="status" style="display:none"></div>
+        <form id="contact_form" novalidate>
+          <div class="form-row">
+            <div class="form-group col-md-6"><label for="fullname">Ad Soyad</label><input type="text" class="form-control" id="fullname" required autocomplete="name"><div class="invalid-feedback">Ad soyad gerekli.</div></div>
+            <div class="form-group col-md-6"><label for="email">E-posta</label><input type="email" class="form-control" id="email" required autocomplete="email"><div class="invalid-feedback">Geçerli bir e-posta girin.</div></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group col-md-4"><label for="type">Tür</label><select id="type" class="form-control"><option>Şikayet</option><option>Öneri</option><option>Bilgi talebi</option></select></div>
+            <div class="form-group col-md-8"><label for="subject">Başlık</label><input type="text" class="form-control" id="subject" required><div class="invalid-feedback">Başlık gerekli.</div></div>
+          </div>
+          <div class="form-group"><label for="content">İçerik</label><textarea class="form-control" id="content" rows="6" required minlength="10"></textarea><div class="invalid-feedback">En az 10 karakterlik içerik yazın.</div></div>
+          <button type="submit" class="btn btn-ak">Gönder <i class="fa fa-paper-plane" aria-hidden="true"></i></button>
+        </form>
+      </div>
+      <div class="col-lg-5 mb-5">
+        <h2 class="section_title_left">İletişim Bilgileri</h2>
+        <ul class="contact_list">
+          <li><i class="fa fa-map-marker" aria-hidden="true"></i><span>Umuttepe Yerleşkesi, Teknopark Cd. No:12, 41001 İzmit / Kocaeli</span></li>
+          <li><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:+902625550123">+90 262 555 01 23</a></li>
+          <li><i class="fa fa-envelope-o" aria-hidden="true"></i><span>info@atlasakademi.example</span></li>
+          <li><i class="fa fa-clock-o" aria-hidden="true"></i><span>Hafta içi 09:00 - 18:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="row"><div class="col">
+      <h2 class="section_title_left">Konum</h2>
+      <div class="map_wrap"><iframe title="Atlas Akademi konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Umuttepe+Kamp%C3%BCs%C3%BC&amp;output=embed" width="100%" height="420" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div></div>
+  </div>
+</section>
+</main>
+<div id="ak-footer"></div>
+</div>
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="styles/bootstrap4/popper.js"></script>
+<script src="styles/bootstrap4/bootstrap.min.js"></script>
+<script src="plugins/greensock/TweenMax.min.js"></script>
+<script src="plugins/greensock/TimelineMax.min.js"></script>
+<script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="plugins/greensock/animation.gsap.min.js"></script>
+<script src="plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="plugins/easing/easing.js"></script>
+<script src="plugins/parallax-js-master/parallax.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/app.js"></script>
+<script src="js/custom.js"></script>
+</body>
+</html>

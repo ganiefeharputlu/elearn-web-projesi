@@ -117,20 +117,25 @@
         '</ul></div>' +
       '</div></div>' +
 
-      '<div class="col-lg-3 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Hızlı Menü</div><ul class="footer_list">' +
+      '<div class="col-lg-2 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Hızlı Menü</div><ul class="footer_list">' +
         '<li><a href="index.html">Ana Sayfa</a></li><li><a href="about.html">Hakkımızda</a></li><li><a href="mission.html">Misyon-Vizyon</a></li>' +
         '<li><a href="announcements.html">Duyurular</a></li><li><a href="stats.html">Sayılarla Atlas</a></li><li><a href="contact.html">İletişim</a></li>' +
       '</ul></div></div>' +
 
-      '<div class="col-lg-3 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Eğitimlerimiz</div><ul class="footer_list">' +
+      '<div class="col-lg-2 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Eğitimlerimiz</div><ul class="footer_list">' +
         catLinks + '<li><a href="units.html">Birimlerimiz</a></li>' +
       '</ul></div></div>' +
 
-      '<div class="col-lg-3 footer_col"><div class="footer_contact"><div class="footer_title">İletişim</div><div class="footer_contact_info">' +
-        '<div class="footer_contact_item"><div class="footer_contact_title">Adres:</div><div class="footer_contact_line">' + esc(SITE.address) + '</div></div>' +
-        '<div class="footer_contact_item"><div class="footer_contact_title">Telefon:</div><div class="footer_contact_line"><a href="tel:+902625550123">' + esc(SITE.phone) + '</a></div></div>' +
-        '<div class="footer_contact_item"><div class="footer_contact_title">E-posta:</div><div class="footer_contact_line">' + esc(SITE.email) + '</div></div>' +
-      '</div></div></div>' +
+      '<div class="col-lg-5 footer_col"><div class="row">' +
+        '<div class="col-md-5 footer_sub"><div class="footer_contact"><div class="footer_title">İletişim</div><div class="footer_contact_info">' +
+          '<div class="footer_contact_item"><div class="footer_contact_title">Adres:</div><div class="footer_contact_line">' + esc(SITE.address) + '</div></div>' +
+          '<div class="footer_contact_item"><div class="footer_contact_title">Telefon:</div><div class="footer_contact_line"><a href="tel:+902625550123">' + esc(SITE.phone) + '</a></div></div>' +
+          '<div class="footer_contact_item"><div class="footer_contact_title">E-posta:</div><div class="footer_contact_line">' + esc(SITE.email) + '</div></div>' +
+        '</div></div></div>' +
+        '<div class="col-md-7 footer_sub"><div class="footer_title">Konum</div>' +
+          '<div class="footer_map"><iframe title="Atlas Akademi konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Umuttepe+Kamp%C3%BCs%C3%BC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' +
+        '</div>' +
+      '</div></div>' +
     '</div>' +
     '<div class="row"><div class="col"><div class="footer_bottom">' +
       '<div>&copy; ' + new Date().getFullYear() + ' ' + esc(SITE.name) + '. Tüm hakları saklıdır. | Web tasarım: <strong>' + esc(SITE.designer) + '</strong></div>' +

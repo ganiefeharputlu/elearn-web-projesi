@@ -259,3 +259,9 @@ body:not([data-page="home"]) .home_container { z-index: 2; }
 .enroll_done > i { font-size: 54px; color: #059669; }
 .enroll_done h2 { font-size: 26px; font-weight: 700; margin: 8px 0; }
 .custom-control-label { font-weight: 500; }
+
+/* ---- Footer harita ---- */
+.footer_map { margin-top: 26px; height: 210px; border-radius: 10px; overflow: hidden; background: #16314d; border: 1px solid rgba(255,255,255,.15); }
+.footer_map iframe { width: 100%; height: 100%; border: 0; display: block; }
+@media (max-width: 767px) { .footer_sub { margin-bottom: 24px; } .footer_map { height: 240px; } }
+.footer_contact_line a[href^="tel"] { white-space: nowrap; }

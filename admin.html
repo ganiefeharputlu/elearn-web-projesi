@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yönetim Paneli | Efelearn</title>
+<link rel="icon" href="images/logo.svg">
+<noscript><meta http-equiv="refresh" content="0; url=admin/login.html"></noscript>
+</head>
+<body>
+<p>Yönetim paneline yönlendiriliyorsunuz... Yönlendirme olmazsa <a href="admin/login.html">buraya tıklayın</a>.</p>
+<script>
+  /* Giriş yapılmışsa panele, yapılmamışsa giriş ekranına gider. */
+  location.replace(sessionStorage.getItem('efelearn_admin') ? 'admin/dashboard.html' : 'admin/login.html');
+</script>
+</body>
+</html>

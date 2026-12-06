@@ -19,7 +19,7 @@ https://themewagon.com/themes/free-bootstrap-4-html5-education-website-template-
 | `styles/theme.css` | Kimliğe özel renk, tipografi, bileşenler, erişilebilirlik |
 
 ## Yönetim paneli
-`admin/login.html` - demo hesap: kullanıcı adı `admin`, şifre `admin123`.
+Siteden admin paneline bağlantı yoktur; adres çubuğuna `…/admin.html` yazılarak girilir (giriş ekranına yönlendirir). Demo hesap: kullanıcı adı `admin`, şifre `admin123`.
 Panel sunucusuzdur: kayıtlar tarayıcının `localStorage` alanına yazılır, bu yüzden değişiklikler yalnızca o tarayıcıda görünür.
 Eklenen dosyalar (dosya başına en fazla 1,5 MB) Base64 olarak saklanır.
 

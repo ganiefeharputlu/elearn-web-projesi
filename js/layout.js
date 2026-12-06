@@ -36,7 +36,7 @@
             '<li><div><i class="fa fa-envelope-o" aria-hidden="true"></i> ' + esc(SITE.email) + '</div></li>' +
           '</ul>' +
           '<div class="top_bar_login ml-auto"><ul>' +
-            '<li><a href="admin/login.html"><i class="fa fa-lock" aria-hidden="true"></i> Yönetim Paneli</a></li>' +
+            '<li><a href="kayit.html"><i class="fa fa-pencil-square-o" aria-hidden="true"></i> Kayıt Talebi</a></li>' +
           '</ul></div>' +
         '</div>' +
       '</div></div></div></div></div>' +
@@ -94,7 +94,7 @@
         '<li class="menu_mm"><a href="about.html">Hakkımızda</a></li>' +
         '<li class="menu_mm"><a href="mission.html">Misyon-Vizyon</a></li>' +
         '<li class="menu_mm"><a href="contact.html">İletişim</a></li>' +
-        '<li class="menu_mm"><a href="admin/login.html">Yönetim Paneli</a></li>' +
+        '<li class="menu_mm"><a href="kayit.html">Kayıt Talebi</a></li>' +
       '</ul></nav>' +
       '<div class="menu_extra">' +
         '<div class="menu_phone"><span class="menu_title">Telefon:</span>' + esc(SITE.phone) + '</div>' +

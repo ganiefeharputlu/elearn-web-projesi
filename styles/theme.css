@@ -271,3 +271,11 @@ body:not([data-page="home"]) .home_container { z-index: 2; }
 .footer_map { height: 250px; }
 .footer .footer_col:last-child { padding-left: 30px; }
 @media (max-width: 991px) { .footer .footer_col:last-child { padding-left: 15px; } }
+
+/* Onay kutusu: sablondaki Bootstrap surumunde custom-control stili yok, gorunur kutu kullan */
+.custom-control { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 10px; padding-left: 0; position: relative; }
+.custom-control-input { position: static; opacity: 1; z-index: auto; flex: 0 0 22px; width: 22px; height: 22px; margin: 1px 0 0; accent-color: #0e7490; cursor: pointer; }
+.custom-control-label { flex: 1 1 0; margin: 0; cursor: pointer; line-height: 1.5; }
+.custom-control .invalid-feedback { flex-basis: 100%; margin-left: 32px; }
+.was-validated .custom-control-input:invalid { outline: 2px solid #b91c1c; outline-offset: 1px; }
+.was-validated .custom-control-input:invalid ~ .invalid-feedback { display: block; }

@@ -169,7 +169,7 @@
           '<li><span>Süre</span><b>' + esc(c.duration) + '</b></li><li><span>Seviye</span><b>' + esc(c.level) + '</b></li>' +
           '<li><span>Eğitmen</span><b>' + esc(c.instructor) + '</b></li><li><span>Sertifika</span><b>Var</b></li><li><span>Dil</span><b>Türkçe</b></li>' +
         '</ul>' +
-        '<a class="btn btn-ak btn-block" href="contact.html?konu=' + encodeURIComponent('Kayıt talebi: ' + c.title) + '">Kayıt Talebi Gönder</a>' +
+        '<a class="btn btn-ak btn-block" href="kayit.html?id=' + c.id + '">Kayıt Talebi Oluştur</a>' +
         '<a class="btn btn-ak-outline btn-block" href="courses.html?cat=' + esc(c.category) + '">Benzer Eğitimler</a>' +
       '</div></aside></div>' +
       (others.length ? '<div class="row mt-5"><div class="col"><h3 class="detail_h">Bu kategorideki diğer eğitimler</h3></div></div><div class="row">' + others.map(function (x) { return '<div class="col-lg-4 col-md-6 mb-4">' + courseCard(x) + '</div>'; }).join('') + '</div>' : '') +
@@ -222,6 +222,55 @@
       var mailto = 'mailto:' + SITE.crmEmail + '?subject=' + encodeURIComponent('[' + msg.type + '] ' + msg.subject) + '&body=' + encodeURIComponent(body);
       $alert.attr('class', 'alert alert-success').html('Teşekkürler! Mesajınız kaydedildi ve müşteri ilişkileri temsilcimize iletilmek üzere e-posta uygulamanız açılıyor. Açılmazsa <a href="' + mailto + '">buraya tıklayın</a>.').show();
       form.reset(); form.classList.remove('was-validated');
+      window.location.href = mailto;
+    });
+  };
+
+  pages.enroll = function () {
+    var courses = Store.all('courses');
+    var $sel = $('#e_course');
+    $sel.html('<option value="">Seçiniz</option>' + courses.map(function (c) { return '<option value="' + c.id + '">' + esc(c.title) + '</option>'; }).join(''));
+    if (qs.get('id')) { $sel.val(qs.get('id')); }
+    function summary() {
+      var c = Store.course($sel.val());
+      $('#e_summary').html(c
+        ? '<img class="enroll_img" src="' + esc(c.image) + '" alt=""><h3>' + esc(c.title) + '</h3>' +
+          '<div class="detail_price">' + (c.oldPrice ? '<s>' + money(c.oldPrice) + '</s>' : '') + '<span>' + money(c.price) + '</span></div>' +
+          '<ul class="detail_facts"><li><span>Süre</span><b>' + esc(c.duration) + '</b></li><li><span>Seviye</span><b>' + esc(c.level) + '</b></li><li><span>Eğitmen</span><b>' + esc(c.instructor) + '</b></li></ul>' +
+          '<a href="course.html?id=' + c.id + '">Eğitim detayını gör</a>'
+        : '<h3>Eğitim seçilmedi</h3><p>Soldaki listeden bir eğitim seçtiğinizde ücret, süre ve eğitmen bilgisi burada görünür.</p>');
+    }
+    $sel.on('change', summary); summary();
+
+    var form = document.getElementById('enroll_form');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var $alert = $('#form_alert');
+      if (!form.checkValidity()) {
+        form.classList.add('was-validated');
+        $alert.attr('class', 'alert alert-danger').text('Lütfen işaretli alanları doldurun.').show();
+        var bad = form.querySelector(':invalid'); if (bad) { bad.focus(); }
+        return;
+      }
+      var c = Store.course($sel.val());
+      var list = Store.all('messages');
+      var msg = {
+        id: Store.nextId(list), date: new Date().toISOString(), type: 'Kayıt talebi', name: $('#e_name').val().trim(),
+        email: $('#e_email').val().trim(), phone: $('#e_phone').val().trim(), course: c.title,
+        subject: 'Kayıt talebi: ' + c.title,
+        content: 'Bilgi düzeyi: ' + $('#e_level').val() + '\nBaşlangıç tercihi: ' + $('#e_start').val() + (($('#e_note').val().trim()) ? '\nNot: ' + $('#e_note').val().trim() : ''),
+        read: false
+      };
+      list.unshift(msg); Store.save('messages', list);
+      var code = 'KYT-' + String(msg.id).padStart(4, '0');
+      var body = 'Kayıt talebi ' + code + '\nEğitim: ' + c.title + ' (' + money(c.price) + ')\nAd Soyad: ' + msg.name + '\nTelefon: ' + msg.phone + '\nE-posta: ' + msg.email + '\n' + msg.content;
+      var mailto = 'mailto:' + SITE.crmEmail + '?subject=' + encodeURIComponent('[Kayıt talebi] ' + c.title) + '&body=' + encodeURIComponent(body);
+      $('#enroll_wrap').hide();
+      $('#enroll_done').html('<i class="fa fa-check-circle" aria-hidden="true"></i><h2>Talebiniz alındı</h2>' +
+        '<p>Talep numaranız: <strong>' + code + '</strong></p>' +
+        '<p><b>' + esc(c.title) + '</b> eğitimi için talebiniz kaydedildi. Eğitim danışmanımız <b>' + esc(msg.phone) + '</b> numarasından veya <b>' + esc(msg.email) + '</b> adresinden size dönecek.</p>' +
+        '<p class="small">E-posta uygulamanız açılmadıysa <a href="' + mailto + '">talebi e-posta ile göndermek için tıklayın</a>.</p>' +
+        '<a class="btn btn-ak" href="courses.html">Diğer eğitimlere bak</a>').show().trigger('focus');
       window.location.href = mailto;
     });
   };

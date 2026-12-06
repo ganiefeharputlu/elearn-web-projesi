@@ -217,13 +217,13 @@
 
   /* ---------- Mesajlar ---------- */
   views.messages = function () {
-    $('#ad_view').html('<h1>Mesajlar</h1><p class="ad_sub">İletişim sayfasındaki şikayet/öneri formundan gelen kayıtlar. ' +
+    $('#ad_view').html('<h1>Mesajlar</h1><p class="ad_sub">Kayıt talepleri ve iletişim sayfasındaki şikayet/öneri formundan gelen mesajlar. ' +
       'Temsilci e-posta adresi: <b>' + esc(SITE.crmEmail) + '</b></p><div id="msg_list"></div>');
     function render() {
       var list = Store.all('messages');
       $('#msg_list').html(list.length ? list.map(function (m) {
         return '<div class="ad_card ad_msg' + (m.read ? '' : ' unread') + '"><div class="d-flex justify-content-between flex-wrap"><div><span class="ann_tag">' + esc(m.type) + '</span> <b>' + esc(m.subject) + '</b></div><small class="text-muted">' + fdate(m.date) + '</small></div>' +
-          '<div class="text-muted small mb-2">' + esc(m.name) + ' &lt;' + esc(m.email) + '&gt;</div><p>' + esc(m.content).replace(/\n/g, '<br>') + '</p>' +
+          '<div class="text-muted small mb-2">' + esc(m.name) + ' &lt;' + esc(m.email) + '&gt;' + (m.phone ? ' &middot; <i class="fa fa-phone"></i> ' + esc(m.phone) : '') + '</div><p>' + esc(m.content).replace(/\n/g, '<br>') + '</p>' +
           '<a class="btn btn-sm btn-ak" href="mailto:' + esc(m.email) + '?subject=' + encodeURIComponent('Re: ' + m.subject) + '"><i class="fa fa-reply"></i> Yanıtla</a> ' +
           '<button class="btn btn-sm btn-outline-secondary" data-read="' + m.id + '">' + (m.read ? 'Okunmadı yap' : 'Okundu işaretle') + '</button> ' +
           '<button class="btn btn-sm btn-outline-danger" data-del="' + m.id + '"><i class="fa fa-trash"></i> Sil</button></div>';

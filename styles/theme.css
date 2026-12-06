@@ -249,3 +249,13 @@ body:not([data-page="home"]) .home_container { z-index: 2; }
 .footer .footer_social ul li a:hover i { color: var(--ak-accent) !important; }
 .footer .footer_contact_line a { color: #e2e8f0; }
 .menu_nav li.msub a { font-size: 13px; font-weight: 500; opacity: .8; padding-right: 14px; }
+
+/* ---- Kayıt talebi ---- */
+.enroll_set { border: 1px solid #dbe4ec; border-radius: 10px; padding: 18px 20px 6px; margin-bottom: 18px; }
+.enroll_set legend { width: auto; font-size: 15px; font-weight: 700; color: var(--ak-primary-dark); padding: 0 8px; margin: 0; }
+.enroll_summary h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.enroll_img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 14px; }
+.enroll_done { background: #ecfdf5; border: 1px solid #6ee7b7; border-radius: 12px; padding: 32px; text-align: center; }
+.enroll_done > i { font-size: 54px; color: #059669; }
+.enroll_done h2 { font-size: 26px; font-weight: 700; margin: 8px 0; }
+.custom-control-label { font-weight: 500; }

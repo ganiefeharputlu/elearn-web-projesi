@@ -1,4 +1,4 @@
-/* Atlas Akademi - Yönetim paneli (sunucusuz).
+/* Efelearn - Yönetim paneli (sunucusuz).
    Veri girişi/düzenleme arayüzüdür; kayıtlar tarayıcının localStorage alanına yazılır.
    Gerçek bir sistemde aynı formlar bir sunucu API'sine bağlanırdı. */
 (function ($) {
@@ -29,16 +29,16 @@
 
   /* ---------- Giriş ---------- */
   if (page === 'login') {
-    if (sessionStorage.getItem('atlas_admin')) { location.replace('dashboard.html'); return; }
+    if (sessionStorage.getItem('efelearn_admin')) { location.replace('dashboard.html'); return; }
     $('#login_form').on('submit', function (e) {
       e.preventDefault();
       if ($('#user').val() === DEMO.user && $('#pass').val() === DEMO.pass) {
-        sessionStorage.setItem('atlas_admin', '1'); location.href = 'dashboard.html';
+        sessionStorage.setItem('efelearn_admin', '1'); location.href = 'dashboard.html';
       } else { $('#login_err').text('Kullanıcı adı veya şifre hatalı.').show(); $('#pass').val('').trigger('focus'); }
     });
     return;
   }
-  if (!sessionStorage.getItem('atlas_admin')) { location.replace('login.html'); return; }
+  if (!sessionStorage.getItem('efelearn_admin')) { location.replace('login.html'); return; }
 
   /* ---------- Ortak iskelet ---------- */
   var nav = [
@@ -50,7 +50,7 @@
   var unread = Store.all('messages').filter(function (m) { return !m.read; }).length;
   $('#admin_shell').html(
     '<a class="skip_link" href="#ad_main">İçeriğe geç</a>' +
-    '<aside class="ad_side" aria-label="Yönetim menüsü"><div class="ad_brand"><img src="../images/logo.svg" alt="">Atlas <span>Yönetim</span></div><nav><ul>' +
+    '<aside class="ad_side" aria-label="Yönetim menüsü"><div class="ad_brand"><img src="../images/logo.svg" alt="">Efelearn <span>Yönetim</span></div><nav><ul>' +
     nav.map(function (n) {
       return '<li><a href="' + n[1] + '" class="' + (page === n[0] ? 'active' : '') + '"' + (page === n[0] ? ' aria-current="page"' : '') + '><i class="fa ' + n[2] + '" aria-hidden="true"></i> ' + n[3] +
         (n[0] === 'messages' && unread ? ' <b class="ad_badge">' + unread + '</b>' : '') + '</a></li>';
@@ -58,7 +58,7 @@
     '</ul></nav><div class="ad_side_foot"><a href="../index.html"><i class="fa fa-external-link" aria-hidden="true"></i> Siteyi görüntüle</a>' +
     '<button type="button" id="ad_logout"><i class="fa fa-sign-out" aria-hidden="true"></i> Çıkış yap</button></div></aside>' +
     '<main class="ad_main" id="ad_main"><div id="ad_view"></div></main>');
-  $('#ad_logout').on('click', function () { sessionStorage.removeItem('atlas_admin'); location.href = 'login.html'; });
+  $('#ad_logout').on('click', function () { sessionStorage.removeItem('efelearn_admin'); location.href = 'login.html'; });
 
   var views = {};
 

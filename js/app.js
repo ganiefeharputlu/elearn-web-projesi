@@ -1,4 +1,4 @@
-/* Atlas Akademi - genel sayfa mantığı (sunucusuz). Veriler data.js / localStorage'dan gelir. */
+/* Efelearn - genel sayfa mantığı (sunucusuz). Veriler data.js / localStorage'dan gelir. */
 (function ($) {
   'use strict';
   var page = document.body.getAttribute('data-page');
@@ -151,7 +151,7 @@
     var c = Store.course(qs.get('id'));
     if (!c) { $('#course_detail').html('<div class="container"><p class="empty_state">Eğitim bulunamadı. <a href="courses.html">Eğitim listesine dön</a></p></div>'); return; }
     var cat = Store.category(c.category);
-    document.title = c.title + ' | Atlas Akademi';
+    document.title = c.title + ' | Efelearn';
     var others = Store.all('courses').filter(function (x) { return x.id !== c.id && x.category === c.category; }).slice(0, 3);
     $('#course_detail').html(
       '<div class="container"><div class="row">' +
@@ -193,7 +193,7 @@
       }).join('') + '</div>');
       return;
     }
-    document.title = u.name + ' | Atlas Akademi';
+    document.title = u.name + ' | Efelearn';
     $('#units_view').html(tabs +
       '<div class="row"><div class="col-lg-7"><h2 class="detail_title">' + esc(u.name) + '</h2>' + nl2p(u.content) +
       '<ul class="check_list">' + u.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' +

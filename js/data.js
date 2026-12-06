@@ -1,16 +1,16 @@
-/* Atlas Akademi - veri katmanı
+/* Efelearn - veri katmanı
    Sunucu tarafı kod yok: içerikler tarayıcının localStorage alanında tutulur.
    İlk açılışta aşağıdaki örnek (seed) veriler yüklenir; admin paneli bu veriyi günceller. */
 (function (w) {
   'use strict';
 
   var SITE = {
-    name: 'Atlas Akademi',
+    name: 'Efelearn',
     slogan: 'Online kurslar ve sertifika',
     address: 'Umuttepe Yerleşkesi, Teknopark Cd. No:12, 41001 İzmit / Kocaeli',
     phone: '+90 262 555 01 23',
-    email: 'info@atlasakademi.example',
-    crmEmail: 'musteri.iliskileri@atlasakademi.example',
+    email: 'info@efelearn.example',
+    crmEmail: 'musteri.iliskileri@efelearn.example',
     designer: 'Gani Efe Harputlu',
     social: {
       instagram: 'https://www.instagram.com/',
@@ -128,7 +128,7 @@
   ];
 
   /* ---- localStorage tabanlı depo ---- */
-  var KEYS = { courses: 'atlas_courses', announcements: 'atlas_announcements', messages: 'atlas_messages' };
+  var KEYS = { courses: 'efelearn_courses', announcements: 'efelearn_announcements', messages: 'efelearn_messages' };
   var SEEDS = { courses: COURSES, announcements: ANNOUNCEMENTS, messages: [] };
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }

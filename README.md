@@ -1,4 +1,4 @@
-# Atlas Akademi - Online Eğitim ve Sertifika Platformu
+# Efelearn - Online Eğitim ve Sertifika Platformu
 
 TBL303 Web Tasarımı dersi projesi. Şablon: **Elearn - Free Bootstrap 4 Education Website Template** (ThemeWagon / Colorlib, CC BY 3.0).
 https://themewagon.com/themes/free-bootstrap-4-html5-education-website-template-elearn/
@@ -11,7 +11,7 @@ https://themewagon.com/themes/free-bootstrap-4-html5-education-website-template-
 | `announcements.html` | Tüm duyurular, en yeniden eskiye |
 | `units.html?u=...` | Birimlerimiz (Eğitmen Kadrosu, Sertifika Birimi, Kariyer Merkezi) |
 | `about.html`, `mission.html`, `contact.html` | Hakkımızda, Misyon-Vizyon, İletişim (Google Harita + şikayet/öneri formu) |
-| `stats.html` | "Sayılarla Atlas": Chart.js ile 6 grafik + sayaçlar |
+| `stats.html` | "Sayılarla Efelearn": Chart.js ile 6 grafik + sayaçlar |
 | `admin/` | Yönetim paneli: giriş, panel (grafikler), duyurular (PDF/Word/resim eki), eğitimler, mesajlar |
 | `js/data.js` | Örnek veri + localStorage deposu (sunucu kodu yok) |
 | `js/layout.js` | Tüm sayfalarda aynı header/footer |

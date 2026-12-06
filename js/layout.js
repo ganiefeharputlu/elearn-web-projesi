@@ -46,7 +46,7 @@
           '<div class="logo_container"><a href="index.html" aria-label="' + esc(SITE.name) + ' ana sayfa">' +
             '<div class="logo_content d-flex flex-row align-items-end justify-content-start">' +
               '<div class="logo_img"><img src="images/logo.svg" alt=""></div>' +
-              '<div class="logo_text">Atlas Akademi</div>' +
+              '<div class="logo_text">Efelearn</div>' +
             '</div></a></div>' +
           '<nav class="main_nav_contaner ml-auto" aria-label="Ana menü">' +
             '<ul class="main_nav">' +
@@ -56,7 +56,7 @@
               '<li class="' + dd('units') + '"><a href="units.html" aria-haspopup="true">Birimlerimiz <i class="fa fa-angle-down" aria-hidden="true"></i></a>' +
                 '<ul class="sub_menu">' + unitLinks + '</ul></li>' +
               '<li' + cls('announcements') + '><a href="announcements.html">Duyurular</a></li>' +
-              '<li' + cls('stats') + '><a href="stats.html">Sayılarla Atlas</a></li>' +
+              '<li' + cls('stats') + '><a href="stats.html">Sayılarla Efelearn</a></li>' +
               '<li' + cls('about') + '><a href="about.html">Hakkımızda</a></li>' +
               '<li' + cls('mission') + '><a href="mission.html">Misyon-Vizyon</a></li>' +
               '<li' + cls('contact') + '><a href="contact.html">İletişim</a></li>' +
@@ -90,7 +90,7 @@
         '<li class="menu_mm"><a href="courses.html">Eğitimlerimiz</a></li>' + mCat +
         '<li class="menu_mm"><a href="units.html">Birimlerimiz</a></li>' + mUnit +
         '<li class="menu_mm"><a href="announcements.html">Duyurular</a></li>' +
-        '<li class="menu_mm"><a href="stats.html">Sayılarla Atlas</a></li>' +
+        '<li class="menu_mm"><a href="stats.html">Sayılarla Efelearn</a></li>' +
         '<li class="menu_mm"><a href="about.html">Hakkımızda</a></li>' +
         '<li class="menu_mm"><a href="mission.html">Misyon-Vizyon</a></li>' +
         '<li class="menu_mm"><a href="contact.html">İletişim</a></li>' +
@@ -106,8 +106,8 @@
     '<footer class="footer"><div class="container"><div class="row">' +
       '<div class="col-lg-3 footer_col"><div class="footer_about">' +
         '<div class="logo_container"><a href="index.html"><div class="logo_content d-flex flex-row align-items-end justify-content-start">' +
-          '<div class="logo_img"><img src="images/logo.svg" alt=""></div><div class="logo_text">Atlas Akademi</div></div></a></div>' +
-        '<div class="footer_about_text"><p>Atlas Akademi; yazılım, veri, yabancı dil ve tasarım kurslarını çevrimiçi sunan bir eğitim platformudur.</p></div>' +
+          '<div class="logo_img"><img src="images/logo.svg" alt=""></div><div class="logo_text">Efelearn</div></div></a></div>' +
+        '<div class="footer_about_text"><p>Efelearn; yazılım, veri, yabancı dil ve tasarım kurslarını çevrimiçi sunan bir eğitim platformudur.</p></div>' +
         '<div class="footer_social"><ul>' +
           '<li><a href="' + s.instagram + '" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>' +
           '<li><a href="' + s.facebook + '" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>' +
@@ -119,7 +119,7 @@
 
       '<div class="col-lg-2 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Hızlı Menü</div><ul class="footer_list">' +
         '<li><a href="index.html">Ana Sayfa</a></li><li><a href="about.html">Hakkımızda</a></li><li><a href="mission.html">Misyon-Vizyon</a></li>' +
-        '<li><a href="announcements.html">Duyurular</a></li><li><a href="stats.html">Sayılarla Atlas</a></li><li><a href="contact.html">İletişim</a></li>' +
+        '<li><a href="announcements.html">Duyurular</a></li><li><a href="stats.html">Sayılarla Efelearn</a></li><li><a href="contact.html">İletişim</a></li>' +
       '</ul></div></div>' +
 
       '<div class="col-lg-2 col-md-6 footer_col"><div class="footer_links"><div class="footer_title">Eğitimlerimiz</div><ul class="footer_list">' +
@@ -133,7 +133,7 @@
           '<div class="footer_contact_item"><div class="footer_contact_title">E-posta:</div><div class="footer_contact_line">' + esc(SITE.email) + '</div></div>' +
         '</div></div></div>' +
         '<div class="col-md-7 footer_sub"><div class="footer_title">Konum</div>' +
-          '<div class="footer_map"><iframe title="Atlas Akademi konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Umuttepe+Kamp%C3%BCs%C3%BC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' +
+          '<div class="footer_map"><iframe title="Efelearn konumu - Google Haritalar" src="https://www.google.com/maps?q=Kocaeli+%C3%9Cniversitesi+Umuttepe+Kamp%C3%BCs%C3%BC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' +
         '</div>' +
       '</div></div>' +
     '</div>' +

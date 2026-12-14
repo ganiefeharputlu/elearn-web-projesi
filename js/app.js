@@ -198,6 +198,22 @@
       '<div class="row"><div class="col-lg-7"><h2 class="detail_title">' + esc(u.name) + '</h2>' + nl2p(u.content) +
       '<ul class="check_list">' + u.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' +
       '<div class="col-lg-5"><div class="detail_img"><img src="' + u.image + '" alt="' + esc(u.name) + ' görseli"></div></div></div>');
+    if (u.id === 'egitmenler') {
+      var seen = {}, people = [];
+      Store.all('courses').forEach(function (c) {
+        if (!c.instructor) { return; }
+        if (!seen[c.instructor]) { seen[c.instructor] = { name: c.instructor, courses: [] }; people.push(seen[c.instructor]); }
+        seen[c.instructor].courses.push(c);
+      });
+      var initials = function (n) {
+        var w = n.replace(/^(Prof\.|Doç\.|Dr\.|Öğr\.|Gör\.)\s*/g, '').replace(/^(Prof\.|Doç\.|Dr\.)\s*/g, '').trim().split(/\s+/);
+        return (w[0].charAt(0) + (w.length > 1 ? w[w.length - 1].charAt(0) : '')).toUpperCase();
+      };
+      $('#units_view').append('<h2 class="detail_title mt-5">Eğitmenlerimiz</h2><div class="row">' + people.map(function (p) {
+        return '<div class="col-lg-3 col-md-6 mb-4 reveal"><div class="teacher_card"><div class="teacher_initials" aria-hidden="true">' + esc(initials(p.name)) + '</div><h3>' + esc(p.name) + '</h3>' +
+          '<ul>' + p.courses.map(function (c) { return '<li><a href="course.html?id=' + c.id + '">' + esc(c.title) + '</a></li>'; }).join('') + '</ul></div></div>';
+      }).join('') + '</div>');
+    }
     $('#unit_title').text(u.name);
   };
 

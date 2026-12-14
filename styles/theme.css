@@ -309,3 +309,10 @@ button.courses_slider_nav { z-index: 5; box-shadow: 0 4px 12px rgba(11, 31, 51, 
   .courses_slider_next { right: -22px; }
 }
 
+
+/* Eğitmen kartları (Birimlerimiz > Eğitmen Kadrosu) */
+.teacher_card { background: #fff; border-radius: 12px; padding: 24px 20px; text-align: center; height: 100%; box-shadow: 0 8px 28px rgba(11, 31, 51, .08); }
+.teacher_initials { width: 72px; height: 72px; line-height: 72px; margin: 0 auto 14px; border-radius: 50%; background: var(--ak-primary); color: #fff; font-size: 24px; font-weight: 600; }
+.teacher_card h3 { font-size: 17px; margin-bottom: 10px; }
+.teacher_card ul { list-style: none; padding: 0; margin: 0; font-size: 14px; }
+.teacher_card li { margin-bottom: 4px; }

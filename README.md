@@ -1,36 +1,73 @@
-# Efelearn - Online Eğitim ve Sertifika Platformu
+# Efelearn
 
-TBL303 Web Tasarımı dersi projesi. Şablon: **Elearn - Free Bootstrap 4 Education Website Template** (ThemeWagon / Colorlib, CC BY 3.0).
-https://themewagon.com/themes/free-bootstrap-4-html5-education-website-template-elearn/
+Online eğitim ve sertifika platformu için hazırlanmış, mobil uyumlu bir web sitesi. Kocaeli Üniversitesi **TBL303 Web Tasarımı** dersi projesi olarak geliştirildi.
 
-## Yapı
-| Dosya | Görev |
-|---|---|
-| `index.html` | Ana sayfa: otomatik slider (3 öne çıkan eğitim), eğitim kataloğu, 5 duyuru (modal), "Daha Fazla" |
-| `courses.html`, `course.html` | Eğitim listesi (kategori/arama/seviye filtresi) ve detay (özellik, açıklama, ücret, görsel) |
-| `announcements.html` | Tüm duyurular, en yeniden eskiye |
-| `units.html?u=...` | Birimlerimiz (Eğitmen Kadrosu, Sertifika Birimi, Kariyer Merkezi) |
-| `about.html`, `mission.html`, `contact.html` | Hakkımızda, Misyon-Vizyon, İletişim (Google Harita + şikayet/öneri formu) |
-| `stats.html` | "Sayılarla Efelearn": Chart.js ile 6 grafik + sayaçlar |
-| `admin/` | Yönetim paneli: giriş, panel (grafikler), duyurular (PDF/Word/resim eki), eğitimler, mesajlar |
-| `js/data.js` | Örnek veri + localStorage deposu (sunucu kodu yok) |
-| `js/layout.js` | Tüm sayfalarda aynı header/footer |
-| `js/app.js` | Sayfa mantığı |
-| `styles/theme.css` | Kimliğe özel renk, tipografi, bileşenler, erişilebilirlik |
+**Canlı site:** https://ganiefeharputlu.github.io/elearn-web-projesi/
+
+![Ana sayfa](docs/ana-sayfa.png)
+
+## Ne var?
+
+- **Ana sayfa:** otomatik ilerleyen slider (tıklayınca eğitim detayı), eğitim kartları, sayaçlar ve son 5 duyuru
+- **Eğitimlerimiz:** kategori, seviye ve arama ile filtrelenen liste, her eğitim için detay sayfası
+- **Birimlerimiz:** Eğitmen Kadrosu, Sertifika Birimi, Kariyer Merkezi
+- **Duyurular:** en yeniden eskiye sıralı liste, tıklayınca açılan pencere (ek dosya dahil)
+- **Sayılarla Efelearn:** 6 grafik ve animasyonlu sayaçlar
+- **Hakkımızda, Misyon-Vizyon, İletişim:** İletişim sayfasında Google Harita ve şikayet/öneri formu
+- **Kayıt Talebi:** eğitim seçip talep oluşturma formu
+- **Yönetim paneli:** duyuru, eğitim ve mesaj yönetimi (aşağıda)
+- Telefon, tablet ve bilgisayarda çalışır; klavye ile gezilebilir
+
+| Sayılarla Efelearn | Yönetim paneli | Mobil |
+|---|---|---|
+| ![Sayılarla Efelearn](docs/sayilarla.png) | ![Yönetim paneli](docs/admin-paneli.png) | <img src="docs/mobil.png" width="160" alt="Mobil görünüm"> |
 
 ## Yönetim paneli
-Siteden admin paneline bağlantı yoktur; adres çubuğuna `…/admin.html` yazılarak girilir (giriş ekranına yönlendirir). Demo hesap: kullanıcı adı `admin`, şifre `admin123`.
-Panel sunucusuzdur: kayıtlar tarayıcının `localStorage` alanına yazılır, bu yüzden değişiklikler yalnızca o tarayıcıda görünür.
-Eklenen dosyalar (dosya başına en fazla 1,5 MB) Base64 olarak saklanır.
+
+Siteden panele bağlantı yoktur. Adres çubuğunda sitenin adresinin sonuna `admin.html` yazılır.
+
+- Demo giriş: kullanıcı adı `admin`, şifre `admin123`
+- Duyuru ekleme/düzenleme/silme (PDF, Word veya resim eki koyulabilir, dosya başına en fazla 1,5 MB)
+- Eğitim ekleme/düzenleme/silme ("Slider'da göster" ile ana sayfa slider'ına eklenir)
+- Formlardan gelen mesajları okuma, yanıtlama, silme
+
+> Sunucu kodu yazılmadığı için veriler tarayıcının `localStorage` alanında tutulur. Yani yapılan değişiklikler yalnızca o tarayıcıda görünür. Giriş ekranı da demo amaçlıdır, gerçek bir güvenlik sağlamaz.
+
+## Formlar
+
+Şikayet/öneri ve kayıt talebi formları, mesajı yönetim paneline kaydeder ve kullanıcının e-posta uygulamasını hazır doldurulmuş şekilde müşteri ilişkileri adresiyle açar (`mailto:`). E-posta, kullanıcı gönder düğmesine basınca gider.
+
+## Kullanılan teknolojiler
+
+HTML, CSS, JavaScript, [Bootstrap 4](https://getbootstrap.com/docs/4.6/), jQuery, Owl Carousel, [Chart.js](https://www.chartjs.org/), Font Awesome 4.7, Google Haritalar (gömme), Poppins yazı tipi.
+
+## Klasör yapısı
+
+| Yol | İçerik |
+|---|---|
+| `index.html`, `courses.html`, `course.html`, `units.html`, `announcements.html`, `stats.html`, `about.html`, `mission.html`, `contact.html`, `kayit.html` | Sayfalar |
+| `admin.html`, `admin/` | Yönetim paneli |
+| `js/data.js` | Örnek veriler ve veri deposu |
+| `js/layout.js` | Tüm sayfalarda ortak üst ve alt kısım |
+| `js/app.js` | Sayfaların çalışma mantığı |
+| `styles/theme.css` | Renkler, yazı tipi ve diğer özel stiller |
+| `images/`, `docs/` | Görseller ve README ekran görüntüleri |
 
 ## Yerelde çalıştırma
-Bir statik sunucu yeterlidir (ör. `npx http-server`). `file://` ile de açılır, ancak harita ve grafikler internet gerektirir.
 
-## Yayına alma
-Klasörün tamamı statik dosyalardır: GitHub Pages, Netlify veya herhangi bir statik barındırmaya yüklenebilir.
+`index.html` dosyasını açmak yeterlidir. Harita ve grafikler internetten yüklendiği için internet gerekir. Sunucu ile açmak isterseniz:
+
+```
+npx http-server
+```
 
 ## Notlar
-- Grafikler Chart.js'i CDN'den yükler (`cdn.jsdelivr.net`).
-- İletişim formu, kaydı panele ekler ve kullanıcının e-posta uygulamasını müşteri ilişkileri adresine (`js/data.js` içindeki `crmEmail`) açar.
-- Adres, telefon ve e-posta örnek değerlerdir; `js/data.js` içindeki `SITE` nesnesinden değiştirilir.
-- Slider görselleri şablonla gelen örnek görsellerdir; kendi görsellerinizle `images/` içinde değiştirin.
+
+- Kurum adı, adres, telefon, e-posta, eğitmenler, fiyatlar ve istatistik rakamları **kurgusaldır**. Sitedeki örnek bilgiler `js/data.js` içindeki `SITE` bölümünden değiştirilebilir.
+- Site statik dosyalardan oluştuğu için GitHub Pages'te yayınlanmıştır.
+
+## Şablon ve lisans
+
+Tasarım, ThemeWagon'daki **Elearn - Free Bootstrap 4 Education Website Template** (Colorlib, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) şablonu üzerine kurulmuştur: https://themewagon.com/themes/free-bootstrap-4-html5-education-website-template-elearn/
+
+Hazırlayan: Gani Efe Harputlu
